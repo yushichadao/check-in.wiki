@@ -1,4 +1,4 @@
-# 后端 API 接口概览
+# API接口概览
 
 > 下列接口均由 `server/`（Express）提供；若部署在子路径（如 `/check-in`），
 > 则所有路径前需加该前缀。`BASE` = `cfg.BASE_PATH`，下文路径均为「部署在根」时的写法。
